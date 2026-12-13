@@ -34,10 +34,11 @@ I build reliable automation systems, multi-agent LLM orchestration pipelines, an
 - Local FFmpeg video rendering, storyboard & montage composition, TTS voice synthesis checks, subtitle alignment, and strict automated QA gates.
 - Extensive unit and integration test coverage (50+ test modules).
 
-### 3. [trendwave-wp](https://github.com/josuelubambo/trendwave-wp)
-*Production WordPress / WooCommerce Theme & Hardened MU-Plugins (PHP · WordPress · Performance)*
-- Custom child theme and modular MU-plugins powering [shop-lowcost.com](https://shop-lowcost.com).
-- Includes REST API security hardening, performance optimizations, clean affiliate redirect routing, and modular UI components.
+### 3. [lca03](https://github.com/josuelubambo/lca03)
+*Local LLM Coding Benchmark & Linux Runtime Harness (Python · Bash · `cgroup v2`)*
+- Evaluates quantized local coding models (`llama.cpp` + `llama-server`) across 5 realistic software-engineering tasks with automated unit-test verifiers and offline deterministic simulation.
+- Measures prompt/generation throughput (tok/s), wall-clock latency, git diff scope, and p95 host HTTP latency under load while enforcing strict CPU, RAM, and disk budgets (`systemd-run --scope` / `cgroup v2` / `nice` + `ionice` + `taskset`).
+- Includes a Linux host resource auditor, continuous `/proc` telemetry sampler, and verifiable clean-teardown lifecycle tools.
 
 ---
 
